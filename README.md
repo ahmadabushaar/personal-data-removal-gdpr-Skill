@@ -10,6 +10,29 @@ Finds and removes your own personal data online: search engines, data brokers, G
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in English; the agent answers in your language.
 
+## Features
+
+- For your own data only (or a client who asked for their own audit), with consent and identity checks.
+- Finds where your name, address, phone or photo appears: search engines, people-search and directory sites, data breaches.
+- Builds an exposure register, then runs the takedowns with ready-made GDPR requests.
+- Escalates legally when a site doesn't respond, and sets up ongoing monitoring.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> My home address shows up on Google, help me remove it
+
+> Check if my email was in a data breach
+
+> Remove my phone number from people-search sites
+
+> Do a full digital footprint audit for my business
+
+## What you get
+
+An exposure register, sent removal requests, and a monitoring plan.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -40,6 +63,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+بتلاقي معلوماتك الشخصية المنشورة على النت (عنوان، رقم، صور، تسريبات) وبتساعدك تحذفها بطلبات GDPR جاهزة. لبياناتك أنت بس.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/personal-data-removal-gdpr-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
